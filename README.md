@@ -17,6 +17,8 @@ Communication Layer – Data transmitted via WiFi / Internet / GSM.
 Processing Layer – Real-time analysis and anomaly detection.
 Application Layer – Dashboard for monitoring and alerts.
 User Layer – Utilities, industries, and residential users.
+
+
 🛠 Technologies Used
 HTML
 CSS
@@ -24,6 +26,8 @@ JavaScript
 IoT Simulation
 MQTT / HTTP APIs
 Cybersecurity monitoring
+
+
 📊 Use Cases
 Smart grid monitoring
 Industrial energy management
